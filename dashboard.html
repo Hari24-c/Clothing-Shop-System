@@ -1,0 +1,117 @@
+<!-- /dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | ClothingShop</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script type="module" src="js/dashboard.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>👕 ClothingShop</h2>
+    <ul>
+      <li class="active">🏠 Dashboard</li>
+      <li><a href="pos.html">🧾 POS / Billing</a></li>
+      <li><a href="stock.html">📦 Stock</a></li>
+      <li><a href="sales.html">📈 Sales</a></li>
+      <li><a href="customers.html">👥 Customers</a></li>
+      <li><a href="expenses.html">🧾 Expenses</a></li>
+      <li><a href="suppliers.html">🚚 Suppliers</a></li>
+      <li><a href="admin.html">⚙️ Admin</a></li>
+    </ul>
+    <button class="logout" onclick="logout()">🔴 Logout</button>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <h1>Dashboard</h1>
+      <div class="actions">
+        <select>
+          <option>This Month</option>
+          <option>This Year</option>
+          <option>Today</option>
+        </select>
+        <span class="icon">🔔<span class="badge">0</span></span>
+        <span class="icon">👤</span>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card green">
+        <div class="icon">💵</div>
+        <div class="details">
+          <p>TODAY'S REVENUE</p>
+          <h2>₹<span id="revenue">0</span></h2>
+          <small>+0%</small>
+        </div>
+      </div>
+      <div class="card blue">
+        <div class="icon">🛍️</div>
+        <div class="details">
+          <p>ITEMS SOLD</p>
+          <h2><span id="sold">0</span></h2>
+          <small>+0%</small>
+        </div>
+      </div>
+      <div class="card orange">
+        <div class="icon">⚠️</div>
+        <div class="details">
+          <p>STOCK ALERTS</p>
+          <h2><span id="stockAlert">0</span></h2>
+          <small>items low in stock</small>
+        </div>
+      </div>
+      <div class="card purple">
+        <div class="icon">📊</div>
+        <div class="details">
+          <p>NET PROFIT</p>
+          <h2>₹<span id="profit">0</span></h2>
+          <small>+0%</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="charts">
+      <div class="chart">
+        <div class="header">
+          <h3>Sales Overview</h3>
+          <div>
+            <button class="tab active">Sales</button>
+            <button class="tab">Profit</button>
+          </div>
+        </div>
+        <canvas id="salesChart"></canvas>
+      </div>
+
+      <div class="chart">
+        <div class="header"><h3>Category Performance</h3></div>
+        <canvas id="categoryChart"></canvas>
+      </div>
+    </div>
+
+    <div class="bottom-panels">
+      <div class="panel">
+        <div class="header">
+          <h3>Recent Sales</h3>
+          <a href="sales.html">View All</a>
+        </div>
+        <ul id="recentSalesList">
+          <li>No sales yet</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <div class="header">
+          <h3>Low Stock Items</h3>
+          <a href="stock.html">Manage Stock</a>
+        </div>
+        <ul id="lowStockList">
+          <li>Loading...</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

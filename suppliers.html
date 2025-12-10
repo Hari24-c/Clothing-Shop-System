@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Supplier Management</title>
+  <link rel="stylesheet" href="suppliers.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📦 Supplier Management</h1>
+    <button onclick="location.href='dashboard.html'" class="backBtn">← Back to Dashboard</button>
+
+    <!-- Supplier Entry Form -->
+    <div class="form-wrapper">
+      <input id="company" placeholder="Company Name" />
+      <input id="phone" placeholder="Phone Number" />
+      <input id="invoice" placeholder="Invoice Number" />
+      <input id="amount" type="number" placeholder="Amount (₹)" />
+      <input id="date" type="date" />
+      <button onclick="addSupplier()">➕ Add Supplier</button>
+    </div>
+
+    <!-- Filter Section -->
+    <div class="filter-wrapper">
+      <input id="searchCompany" placeholder="🔍 Search by company name" />
+      <input type="date" id="fromDate" placeholder="Date From" />
+      <input type="date" id="toDate" placeholder="To" />
+      <select id="paidFilter" onchange="loadSuppliers()">
+        <option value="all">All</option>
+        <option value="paid">Paid</option>
+        <option value="unpaid">Unpaid</option>
+      </select>
+      <button onclick="loadSuppliers()">🔄 Apply Filters</button>
+    </div>
+
+    <!-- Supplier List -->
+    <h2 class="section-title">📋 Supplier List</h2>
+    <div id="supplierList"></div>
+  </div>
+
+  <script type="module" src="js/suppliers.js"></script>
+</body>
+</html>

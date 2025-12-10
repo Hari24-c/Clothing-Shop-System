@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stock | ClothingShop</title>
+  <link rel="stylesheet" href="stock.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-actions">
+  <button onclick="location.href='dashboard.html'" class="backBtn">← Back to Dashboard</button>
+</div>
+      <h1>🧺 Stock Management</h1>
+      
+      <button id="addProductBtn">+ Add Product</button>
+    </header>
+
+    <div id="stockAlert" class="alert hidden">⚠️ Low stock alert! Check the highlighted products below.</div>
+
+    <table id="stockTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Item</th>
+          <th>Brand</th>
+          <th>Size</th>
+          <th>Color</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="stockBody"></tbody>
+    </table>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <h2>Add Product</h2>
+      <input type="text" id="productId" placeholder="Product ID" />
+      <input type="text" id="itemName" placeholder="Item Name" />
+      <input type="text" id="brand" placeholder="Brand" />
+      <input type="text" id="size" placeholder="Size" />
+      <input type="text" id="color" placeholder="Color" />
+      <input type="text" id="category" placeholder="Category" />
+      <input type="number" id="quantity" placeholder="Quantity" />
+      <input type="number" id="price" placeholder="Price" />
+      <div class="modal-actions">
+        <button id="saveBtn">💾 Save</button>
+        <button id="cancelBtn">❌ Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/stock.js"></script>
+</body>
+</html>

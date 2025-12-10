@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Clothing Shop</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <!-- Animated background orbs -->
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+  <div class="bg-orb orb3"></div>
+
+  <div class="login-container">
+    <div class="card">
+      <h2>Welcome Back 👋</h2>
+      <p class="subtitle">Login to manage your shop</p>
+
+      <div class="input-group">
+        <input type="email" id="login-email" required>
+        <label>Email</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="login-password" required>
+        <label>Password</label>
+      </div>
+
+      <button id="login-btn">Login</button>
+
+      <p class="link">
+        Don't have an account?
+        <a href="signup.html">Sign up</a>
+      </p>
+
+      <div class="message" id="login-message"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>

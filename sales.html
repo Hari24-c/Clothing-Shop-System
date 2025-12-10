@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sales | ClothingShop</title>
+  <link rel="stylesheet" href="sales.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sales Management</h1>
+      <div class="header-actions">
+  <button onclick="location.href='dashboard.html'" class="backBtn">← Back to Dashboard</button>
+</div>
+
+      <div class="filter-group">
+        <label>Date Filter:</label>
+        <input type="date" id="startDate">
+        <input type="date" id="endDate">
+        <button id="filterBtn">Filter</button>
+        <button id="todayBtn">Today</button>
+        <button id="weekBtn">This Week</button>
+        <button id="monthBtn">This Month</button>
+        <button id="resetBtn">Reset</button>
+        <button id="exportBtn">Export to Excel</button>
+        <span id="totalSales">Total: ₹0.00</span>
+      </div>
+      <button id="addSaleBtn">+ Add Sale</button>
+    </header>
+
+    <table id="salesTable">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Quantity</th>
+          <th>Price</th>
+          <th>Total</th>
+          <th>Date</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="salesBody">
+        <!-- Sales records go here -->
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Modal for adding/editing sales -->
+  <div class="modal" id="saleModal">
+    <div class="modal-content">
+      <h2 id="saleModalTitle">Add Sale</h2>
+      <input type="text" id="saleItem" placeholder="Item">
+      <input type="number" id="saleQuantity" placeholder="Quantity">
+      <input type="number" id="salePrice" placeholder="Price per unit">
+      <input type="date" id="saleDate">
+      <div class="modal-actions">
+        <button id="saveSaleBtn">Save</button>
+        <button id="cancelSaleBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/sales.js"></script>
+</body>
+</html>

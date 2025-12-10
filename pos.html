@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>POS Billing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="pos.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- ✅ SHOP HEADER (LOGO + NAME ALIGNED) -->
+    <div class="shop-header">
+      <img src="logo.png" class="shop-logo">
+      <div class="shop-text">
+        <h1>Clothing Shop POS</h1>
+        <p>123 Main Road, Chennai | GSTIN: 29ABCDE1234F1Z5</p>
+      </div>
+    </div>
+
+    <!-- ✅ HEADER ACTIONS -->
+    <div class="header-actions">
+      <button onclick="location.href='dashboard.html'" class="backBtn">← Dashboard</button>
+      <span id="invoiceNumber">INV-XXXX</span>
+      <button id="themeToggle">Toggle Theme</button>
+    </div>
+
+    <!-- ✅ CUSTOMER INFO -->
+    <div class="form">
+      <input type="text" id="customerPhone" placeholder="Customer Phone" />
+      <input type="text" id="customerName" placeholder="Customer Name" />
+      <input type="text" id="customerGST" placeholder="Customer GST (optional)" />
+    </div>
+
+    <!-- ✅ PRODUCT ENTRY -->
+    <div class="form">
+      <input type="date" id="saleDate" />
+      <input type="text" id="barcodeInput" placeholder="Scan Barcode & Enter" />
+      <input type="text" id="productId" placeholder="Product ID" />
+      <input type="text" id="productName" placeholder="Product Name" />
+      <input type="number" id="price" placeholder="Price" />
+      <input type="number" id="qty" placeholder="Qty" />
+      <button id="addToCartBtn">Add</button>
+    </div>
+
+    <!-- ✅ PAYMENT MODE (PROPERLY ALIGNED) -->
+    <div class="form payment-row">
+      <select id="paymentMode">
+        <option value="Cash">Cash</option>
+        <option value="UPI">UPI</option>
+        <option value="Card">Card</option>
+      </select>
+
+      <input type="number" id="discount" placeholder="Discount ₹" />
+      <input type="number" id="tax" placeholder="Tax %" />
+    </div>
+
+    <!-- ✅ SEARCH (UNCHANGED) -->
+    <div class="search">
+      <input type="text" id="searchInput" placeholder="Search product..." />
+      <ul id="searchResults"></ul>
+    </div>
+
+    <!-- ✅ CART -->
+    <h2>🛒 Cart</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th><th>Name</th><th>Qty</th>
+          <th>Price</th><th>Total</th><th>❌</th>
+        </tr>
+      </thead>
+      <tbody id="cartBody"></tbody>
+    </table>
+
+    <div class="actions">
+      <button id="submitSaleBtn">Submit Sale</button>
+      <button id="grandTotalBtn">Grand Total</button>
+      <button id="printInvoiceBtn">Print</button>
+      <button id="exportPdfBtn">Export PDF</button>
+    </div>
+
+    <div id="grandTotalSummary"></div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script type="module" src="js/pos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+
+</body>
+</html>

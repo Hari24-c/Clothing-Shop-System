@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Customer Management</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="customers.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>👥 Customer Management</h1>
+    <button onclick="location.href='dashboard.html'" class="backBtn">← Back to Dashboard</button>
+
+    <div class="search-section">
+      <input type="text" id="searchPhone" placeholder="Search by phone or name" />
+      <button id="searchBtn">🔍 Search</button>
+    </div>
+
+    <div id="customerDetails" class="customer-box"></div>
+    <div id="purchaseHistory" class="history-box"></div>
+    <button id="deleteCustomerBtn" class="deleteBtn" style="display: none;">🗑️ Delete Customer</button>
+
+    <hr>
+
+    <h2>📋 All Customers</h2>
+    <div id="allCustomers" class="all-customers"></div>
+  </div>
+
+  <script type="module" src="js/customers.js"></script>
+</body>
+</html>

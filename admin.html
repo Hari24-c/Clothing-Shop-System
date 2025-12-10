@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div class="dashboard-container">
+    <h1>📊 Admin Dashboard</h1>
+
+    <div class="cards">
+      <div class="card" id="totalSales">₹0<br/><span>Total Sales Today</span></div>
+      <div class="card" id="totalExpenses">₹0<br/><span>Total Expenses Today</span></div>
+      <div class="card" id="totalCustomers">0<br/><span>Total Customers</span></div>
+      <div class="card" id="lowStock">0<br/><span>Low Stock Items</span></div>
+    </div>
+
+    <div class="quick-links">
+      <button onclick="location.href='pos.html'">🧾 POS / Billing</button>
+      <button onclick="location.href='customers.html'">👥 Customers</button>
+      <button onclick="location.href='stock.html'">📦 Stock</button>
+      <button onclick="location.href='expenses.html'">💸 Expenses</button>
+      <button onclick="location.href='suppliers.html'">🏢 Suppliers</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
